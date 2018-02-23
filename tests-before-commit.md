@@ -11,8 +11,11 @@ All that you need is to add the file here:
 with
 
 ```bash
+set -e
+
 cd functions
-npm test
+npm run lint -- --fix
+npm run mocha
 ```
 
 it should be executable
