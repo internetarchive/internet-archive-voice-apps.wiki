@@ -1,3 +1,4 @@
 Welcome to the Internet Archive Google Action wiki!
 
-- [my first issue](./my-first-issue)
+- [My First Issue](./my-first-issue)
+- [Tests Before Commit](./tests-before-commit)
