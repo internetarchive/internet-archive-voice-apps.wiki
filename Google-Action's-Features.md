@@ -4,3 +4,4 @@ If app exceeds this limit assistant answer:
 > {{APP-NAME}} isn't responding right now. Try again soon
 
 - [control volume](https://support.google.com/googlehome/answer/7072489?hl=en)
+- [logs of your actions with voice assistant](https://myactivity.google.com/)
