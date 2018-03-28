@@ -59,7 +59,7 @@ focus on  important for IA audio interface
 ### Alexa Skills
 #### model
 - intents (naming convention is `CamelStyle`)
-- slots
+- slots (Custom slot types) - is there any limits for possible values?
 - ❓doesn't have structures (follow-up and context)
 ### Actions on Google (Dialog Flow)
 #### model
