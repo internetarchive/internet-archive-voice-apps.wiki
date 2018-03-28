@@ -24,8 +24,10 @@ focus on  important for IA audio interface
 - automatic deployment?
 
 ## ✅ Docs
+### Alexa Skills
 - [alexa](https://developer.amazon.com/docs/custom-skills/)
 - [alexa on github](https://github.com/alexa/)
+### Actions on Google (Dialog Flow)
 
 ## ✅ Enviropment
 ### Alexa Skills
@@ -42,7 +44,7 @@ focus on  important for IA audio interface
 ## ✅ Support of SSML
 ### Alexa Skills
 
-- emphasis tag words fine
+- `emphasis` tag words fine
 
 ### Actions on Google (Dialog Flow)
 - [has problem with emphasis tag](https://stackoverflow.com/questions/49513100/actions-of-google-doesnt-play-correctly-ssml-emphasis-and-consider-it-as-a-para)
@@ -72,6 +74,10 @@ focus on  important for IA audio interface
 ### Google
 
 ```
+
+# Frameworks or App which have common business logic for both Amazon Alexa and Actions of Google
+- https://github.com/tartanguru/alexa-assistant
+- Jovo framework
 
 Business logic (Jovo framework covers these)
 - associating state with an "ask" 
