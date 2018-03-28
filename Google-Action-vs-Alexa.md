@@ -1,9 +1,10 @@
-# Compare implementation of features which are important for IA audio interface
+# Compare implementation of features Google Action and Alexa
+focus on  important for IA audio interface
 
-## user's session state
+## User's session state
 
 
-## default db
+## Default DB
 
 ### Alexa Skills
 
@@ -11,23 +12,34 @@
 
 ### Actions on Google (Dialog Flow)
 
-## deploy
+## Deploy
 ### Alexa Skills
-[Lambda](https://aws.amazon.com/lambda/)
+- [Lambda](https://aws.amazon.com/lambda/)
+- [lambda console](https://console.aws.amazon.com/lambda/)
+- [alexa console](https://developer.amazon.com/alexa/console/ask)
+- automatic deployment?
 ### Actions on Google (Dialog Flow)
+- actions of google
+- dialog flow
+- automatic deployment?
 
-## enviropment
+## Docs
+- [alexa](https://developer.amazon.com/docs/custom-skills/)
+- [alexa on github](https://github.com/alexa/)
+
+## Enviropment
 ### Alexa Skills
 - [Nodejs v6.10](https://docs.aws.amazon.com/lambda/latest/dg/programming-model.html)
 - extra: https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-context.html
   - context.getRemainingTimeInMillis() - how many time left before timeout
+
 ### Actions on Google (Dialog Flow)
 
-## simple chatting with a user
+## Simple chatting with a user
 
-## suggestings
+## Suggestings
 
-## support of SSML
+## Support of SSML
 ### Alexa Skills
 
 - emphasis tag words fine
@@ -35,13 +47,13 @@
 ### Actions on Google (Dialog Flow)
 - [has problem with emphasis tag](https://stackoverflow.com/questions/49513100/actions-of-google-doesnt-play-correctly-ssml-emphasis-and-consider-it-as-a-para)
 
-## audio playing and its control
+## Audio playing and its control
 
-## endpoint
+## Endpoint
 
-## slots and entities
+## Slots and entities
 
-## sync dialog model with Git repository
+## Sync dialog model with Git repository
 ### Alexa Skills
 #### model
 - intents (naming convention is `CamelStyle`)
