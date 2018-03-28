@@ -60,7 +60,8 @@ focus on  important for IA audio interface
 #### model
 - intents (naming convention is `CamelStyle`)
 - slots (Custom slot types) - is there any limits for possible values?
-- ❓doesn't have structures (follow-up and context)
+- dialog model
+- ❓doesn't have structures (like follow-up and context in Dialog Flow - is it `Dialog model`?)
 ### Actions on Google (Dialog Flow)
 #### model
 - intents, utterances
