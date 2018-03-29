@@ -73,6 +73,13 @@ focus on  important for IA audio interface
 - entities
 - follow-ups and context
 
+### Validation input
+### Alexa
+- [_Although input to a custom slot type is weighted towards the values in the list, it is not constrained to just the items on the list. Your code still needs to include validation and error checking when using slot values._](https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html)
+
+### Google
+
+
 ## ⬜️ Comparison Template
 ```
 ### Alexa
