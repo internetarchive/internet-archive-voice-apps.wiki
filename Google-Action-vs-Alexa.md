@@ -91,6 +91,10 @@ focus on  important for IA audio interface
 
 ```
 
+# Improvement (should convert to issues once finish comparison)
+- Alexa intent name should be in camel style - so we should convert it on-fly to kebab style
+- Alexa have native intents - `AMAZON.HelpIntent`, `AMAZON.Next` we should map them to orignal handlers (for example create folder `amazon` which would have `help-intent.js`, `next.js` and etc. and execute appropriate handlers.
+
 # Frameworks or App which have common business logic for both Amazon Alexa and Actions of Google
 - https://github.com/tartanguru/alexa-assistant
 - Jovo framework
