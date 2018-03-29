@@ -32,6 +32,7 @@ focus on  important for IA audio interface
 ## ✅ Enviropment
 ### Alexa Skills
 - [Nodejs v6.10](https://docs.aws.amazon.com/lambda/latest/dg/programming-model.html)
+- [node.js sdk](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs)
 - extra: https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-context.html
   - context.getRemainingTimeInMillis() - how many time left before timeout
 
