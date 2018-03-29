@@ -59,6 +59,8 @@ focus on  important for IA audio interface
 ### Alexa Skills
 #### model
 - intents (naming convention is `CamelStyle`)
+  - [built-in intents](https://developer.amazon.com/docs/custom-skills/understanding-the-structure-of-the-built-in-intent-library.html)
+  - ❓ could we use built-in intents (`AMAZON.SearchAction<object@type>`) with custom type?
 - slots (Custom slot types) - is there any limits for possible values?
 - Utterances (samples of user's speeches)
 - dialog model
