@@ -67,6 +67,9 @@ focus on  important for IA audio interface
 #### api
 - ? could we use this one to sync intents, slots, and samples? https://developer.amazon.com/docs/smapi/interaction-model-operations.html
 
+#### Limits
+- [50,000 custom slot values](https://developer.amazon.com/docs/custom-skills/create-and-edit-custom-slot-types.html#custom-slot-type-values),  totaled across all custom slots used in the interaction model.
+
 ### Actions on Google (Dialog Flow)
 #### model
 - intents, utterances
