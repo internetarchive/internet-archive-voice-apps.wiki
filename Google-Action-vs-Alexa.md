@@ -60,8 +60,13 @@ focus on  important for IA audio interface
 #### model
 - intents (naming convention is `CamelStyle`)
 - slots (Custom slot types) - is there any limits for possible values?
+- Utterances (samples of user's speeches)
 - dialog model
 - ❓doesn't have structures (like follow-up and context in Dialog Flow - is it `Dialog model`?)
+
+#### api
+- ? could we use this one to sync intents, slots, and samples? https://developer.amazon.com/docs/smapi/interaction-model-operations.html
+
 ### Actions on Google (Dialog Flow)
 #### model
 - intents, utterances
