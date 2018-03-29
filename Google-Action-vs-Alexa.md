@@ -36,6 +36,7 @@ focus on  important for IA audio interface
   - context.getRemainingTimeInMillis() - how many time left before timeout
 
 ### Actions on Google (Dialog Flow)
+- Nodejs v6.11.5
 
 ## ✅ Simple chatting with a user
 
