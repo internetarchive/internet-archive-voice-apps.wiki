@@ -13,7 +13,9 @@ focus on  important for IA audio interface
 
 ### Alexa Skills
 - `session.sessionId`
-- `session.user.userId`
+- `session.user.userId` [more](https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html)
+> The userId is automatically generated when a user enables the skill in the Alexa app.
+> Disabling and re-enabling a skill generates a new identifier.
 - `session.attributes[key]=value` - session storage
   - is it available on music playing?
   > The session is included for all standard requests, but it is not included for AudioPlayer, VideoApp, or PlaybackController requests. (https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#session-object)
@@ -81,6 +83,10 @@ focus on  important for IA audio interface
 ### Alexa Skills
 - [progressive response](https://developer.amazon.com/docs/custom-skills/send-the-user-a-progressive-response.html) (response before final reponse)
   - maximum 5 progressive responses
+- limits:
+  - outputSpeech cannot exceed 8000 characters
+  - All of the text included in a card cannot exceed 8000 characters. This includes the title, content, text, and image URLs.
+  - The total size of your response cannot exceed 24 kilobytes.
 ### Actions on Google (Dialog Flow)
 - doesn't support progressive reponse
 
