@@ -19,14 +19,16 @@ focus on  important for IA audio interface
 - `session.attributes[key]=value` - session storage
   - is it available on music playing?
   > The session is included for all standard requests, but it is not included for AudioPlayer, VideoApp, or PlaybackController requests. (https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#session-object)
+  > Session attributes are ignored if included on a response to an AudioPlayer or PlaybackController request. [more](https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#response-parameters)
 
 ### Actions on Google (Dialog Flow)
 
-## ✅ Default DB
+## ✅ Default DB (Persistant state)
 
 ### Alexa Skills
 
 [AWS DynamoDB](https://aws.amazon.com/dynamodb/)
+- [Alexa.CreateStateHandler](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs)
 
 ### Actions on Google (Dialog Flow)
 
@@ -54,6 +56,10 @@ focus on  important for IA audio interface
 - extra: https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-context.html
   - context.getRemainingTimeInMillis() - how many time left before timeout
 
+## Error handling
+### Alexa Skills
+- Could handle [sessionendedrequest](https://developer.amazon.com/docs/custom-skills/request-types-reference.html#sessionendedrequest-parameters) and log in case of failure
+
 ### Actions on Google (Dialog Flow)
 - Nodejs v6.11.5
 
@@ -64,6 +70,12 @@ focus on  important for IA audio interface
 
 
 ## ✅ Simple chatting with a user
+
+## Default start of app session (without extra information)
+### Alexa Skills
+- [LaunchRequest](https://developer.amazon.com/docs/custom-skills/request-types-reference.html#launchrequest)
+### Actions on Google (Dialog Flow)
+- welcome intent
 
 ## ✅ Suggestings
 
@@ -76,6 +88,10 @@ focus on  important for IA audio interface
 - [has problem with emphasis tag](https://stackoverflow.com/questions/49513100/actions-of-google-doesnt-play-correctly-ssml-emphasis-and-consider-it-as-a-para)
 
 ## ✅ Audio playing and its control
+### Alexa Skills
+- directives [more](https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#response-object)
+
+### Actions on Google (Dialog Flow)
 
 ## ✅ Endpoint
 
@@ -136,6 +152,9 @@ focus on  important for IA audio interface
 - verify whether we need a progressive response and once we need to implement it:
   - implement [hack actions on google](https://plus.google.com/+EugeneKrevenets/posts/drd4Tj8AwXg)
   - and Alexa
+
+# Questions to Alexa team
+- we don't have session attributes for `AudioPlayer`, `PlaybackController` does it mean that we can't hold the index of current playing song in session attributes? And why so?
 
 # Frameworks or App which have common business logic for both Amazon Alexa and Actions of Google
 - https://github.com/tartanguru/alexa-assistant
