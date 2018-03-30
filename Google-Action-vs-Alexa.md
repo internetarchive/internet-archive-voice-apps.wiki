@@ -83,7 +83,7 @@ focus on  important for IA audio interface
 ### Alexa Skills
 - [progressive response](https://developer.amazon.com/docs/custom-skills/send-the-user-a-progressive-response.html) (response before final reponse)
   - maximum 5 progressive responses
-- limits:
+- [limits](https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#response-format):
   - outputSpeech cannot exceed 8000 characters
   - All of the text included in a card cannot exceed 8000 characters. This includes the title, content, text, and image URLs.
   - The total size of your response cannot exceed 24 kilobytes.
