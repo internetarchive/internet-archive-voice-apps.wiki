@@ -1,6 +1,14 @@
 # Compare implementation of features Google Action and Alexa
 focus on  important for IA audio interface
 
+## ✅ Config
+
+### Alexa Skills
+
+
+### Actions on Google (Dialog Flow)
+- function.config()
+
 ## ✅ User's session state
 
 
@@ -55,6 +63,12 @@ focus on  important for IA audio interface
 
 ## ✅ Endpoint
 
+## ✅ Response
+### Alexa Skills
+- [progressive reponse](https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html#send-a-progressive-response) (response before final reponse)
+### Actions on Google (Dialog Flow)
+- doesn't support progressive reponse
+
 ## ✅ Slots and entities
 
 ## ✅ Sync dialog model with Git repository
@@ -80,7 +94,7 @@ focus on  important for IA audio interface
 - entities
 - follow-ups and context
 
-### Validation input
+## Validation input
 ### Alexa
 - [_Although input to a custom slot type is weighted towards the values in the list, it is not constrained to just the items on the list. Your code still needs to include validation and error checking when using slot values._](https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html)
 
