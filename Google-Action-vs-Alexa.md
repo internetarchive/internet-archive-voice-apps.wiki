@@ -65,7 +65,8 @@ focus on  important for IA audio interface
 
 ## ✅ Response
 ### Alexa Skills
-- [progressive reponse](https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html#send-a-progressive-response) (response before final reponse)
+- [progressive response](https://developer.amazon.com/docs/custom-skills/send-the-user-a-progressive-response.html) (response before final reponse)
+  - maximum 5 progressive responses
 ### Actions on Google (Dialog Flow)
 - doesn't support progressive reponse
 
