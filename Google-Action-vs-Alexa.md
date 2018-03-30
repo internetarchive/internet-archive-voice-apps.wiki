@@ -11,6 +11,11 @@ focus on  important for IA audio interface
 
 ## ✅ User's session state
 
+### Alexa Skills
+
+
+### Actions on Google (Dialog Flow)
+- `sessionAttributes`
 
 ## ✅ Default DB
 
@@ -112,7 +117,10 @@ focus on  important for IA audio interface
 
 # Improvement (should convert to issues once finish comparison)
 - Alexa intent name should be in camel style - so we should convert it on-fly to kebab style
-- Alexa have native intents - `AMAZON.HelpIntent`, `AMAZON.Next` we should map them to orignal handlers (for example create folder `amazon` which would have `help-intent.js`, `next.js` and etc. and execute appropriate handlers.
+- Alexa have native intents - `AMAZON.HelpIntent`, `AMAZON.Next` we should map them to original handlers (for example create folder `amazon` which would have `help-intent.js`, `next.js` and etc. and execute appropriate handlers.
+- verify whether we need a progressive response and once we need to implement it:
+  - implement [hack actions on google](https://plus.google.com/+EugeneKrevenets/posts/drd4Tj8AwXg)
+  - and Alexa
 
 # Frameworks or App which have common business logic for both Amazon Alexa and Actions of Google
 - https://github.com/tartanguru/alexa-assistant
