@@ -12,10 +12,13 @@ focus on  important for IA audio interface
 ## ✅ User's session state
 
 ### Alexa Skills
-
+- `session.sessionId`
+- `session.user.userId`
+- `session.attributes[key]=value` - session storage
+  - is it available on music playing?
+  > The session is included for all standard requests, but it is not included for AudioPlayer, VideoApp, or PlaybackController requests. (https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#session-object)
 
 ### Actions on Google (Dialog Flow)
-- `sessionAttributes`
 
 ## ✅ Default DB
 
@@ -51,6 +54,12 @@ focus on  important for IA audio interface
 
 ### Actions on Google (Dialog Flow)
 - Nodejs v6.11.5
+
+## ✅Handle Next song
+### Alexa Skills
+- [PlaybackNearlyFinished](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html#playbacknearlyfinished)
+### Actions on Google (Dialog Flow)
+
 
 ## ✅ Simple chatting with a user
 
