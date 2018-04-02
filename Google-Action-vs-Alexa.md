@@ -168,6 +168,7 @@ focus on  important for IA audio interface
 
 # Questions to Alexa team
 - we don't have session attributes for `AudioPlayer`, `PlaybackController` does it mean that we can't hold the index of current playing song in session attributes? And why so?
+- we can [add a track to the queue](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html#play). So what is the max length of the queue?
 
 # Frameworks or App which have common business logic for both Amazon Alexa and Actions of Google
 - https://github.com/tartanguru/alexa-assistant
