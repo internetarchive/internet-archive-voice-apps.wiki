@@ -68,6 +68,12 @@ focus on  important for IA audio interface
 - [PlaybackNearlyFinished](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html#playbacknearlyfinished)
 ### Actions on Google (Dialog Flow)
 
+## ✅ Play Audio
+### Alexa Skills
+
+### Actions on Google (Dialog Flow)
+- reach response + media response
+- app.StandardIntents.MEDIA_STATUS + app.getMediaStatus() == app.Media.Status.FINISHED
 
 ## ✅ Simple chatting with a user
 
