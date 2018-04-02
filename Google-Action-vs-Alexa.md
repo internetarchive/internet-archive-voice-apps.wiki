@@ -63,18 +63,24 @@ focus on  important for IA audio interface
 ### Actions on Google (Dialog Flow)
 - Nodejs v6.11.5
 
-## ✅Handle Next song
-### Alexa Skills
-- [PlaybackNearlyFinished](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html#playbacknearlyfinished)
-### Actions on Google (Dialog Flow)
-- app.StandardIntents.MEDIA_STATUS + app.getMediaStatus() == app.Media.Status.FINISHED [more]((https://developers.google.com/actions/assistant/responses#media_responses))
-
-## ✅ Play Audio
+## ✅ Play Audio. Start
 ### Alexa Skills
 - [AudioPlayer](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html)
 
 ### Actions on Google (Dialog Flow)
 - reach response + media response [more](https://developers.google.com/actions/assistant/responses#media_responses)
+
+## ✅ Play Audio. Handle Next song
+### Alexa Skills
+- [PlaybackNearlyFinished](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html#playbacknearlyfinished)
+### Actions on Google (Dialog Flow)
+- app.StandardIntents.MEDIA_STATUS + app.getMediaStatus() == app.Media.Status.FINISHED [more]((https://developers.google.com/actions/assistant/responses#media_responses))
+
+## ✅ Play Audio. Queue
+### Alexa Skills
+- queue [more](https://developer.amazon.com/docs/custom-skills/audioplayer-interface-reference.html#playbacknearlyfinished)
+### Actions on Google (Dialog Flow)
+- _none_
 
 ## ✅ Simple chatting with a user
 
