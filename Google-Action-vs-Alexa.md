@@ -72,7 +72,7 @@ focus on  important for IA audio interface
 ### Alexa Skills
 
 ### Actions on Google (Dialog Flow)
-- reach response + media response
+- reach response + media response [more](https://developers.google.com/actions/assistant/responses#media_responses)
 - app.StandardIntents.MEDIA_STATUS + app.getMediaStatus() == app.Media.Status.FINISHED
 
 ## ✅ Simple chatting with a user
