@@ -18,8 +18,8 @@
 - create zip file
 - upload to s3 (https://aws.amazon.com/sdk-for-node-js/)
 - set to lambda url to zip file
-- define link to module + handle function
-_TODO: maybe it could be implemented in pipeline script_
+- define link to module + handle function [more information about node.js in lambda](https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-handler.html)
+  _TODO: maybe it could be implemented in pipeline script_
 
 # Test
 
