@@ -1,5 +1,5 @@
 # create draft skill
-- `ask clone --skill-id <skill-id>`
+- `ask clone --skill-id <skill-id>` [more](https://developer.amazon.com/docs/smapi/ask-cli-command-reference.html#clone-command)
 - What is the right way to create draft/dev copy of production skill?
 
 # Setup env
