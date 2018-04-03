@@ -1,4 +1,5 @@
 # create draft skill
+- `ask clone --skill-id <skill-id>`
 - What is the right way to create draft/dev copy of production skill?
 
 # Setup env
