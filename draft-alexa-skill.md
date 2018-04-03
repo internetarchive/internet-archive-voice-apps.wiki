@@ -8,11 +8,13 @@
   - add attach `AmazonDynamoDBFullAccess`
 - What is the right way to create draft/dev copy of production skill?
 
+# Running locally
+- TODO: [read](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs/issues/73) could use [ngrok](http://ngrok.io/) + Express.js
+
 # Setup env
 
 # Deploy draft
 - [setup AWS credentials](https://developer.amazon.com/docs/smapi/set-up-credentials-for-an-amazon-web-services-account.html)
-- Could I use a local server with [ngrok](http://ngrok.io/) without deploying to Amazon clouds?
 
 # Test
 
