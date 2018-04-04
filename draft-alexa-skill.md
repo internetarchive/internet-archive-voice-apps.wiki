@@ -22,4 +22,4 @@
   _TODO: maybe it could be implemented in pipeline script_
 
 # Test
-- automatic tests [blog post](https://medium.com/@hayk.gharagyozyan95/automating-alexa-skill-dialog-testing-a8ea96c6ba7d) it uses [bespoke cli](https://bespoken.io/features/#cli) and  
+- [automatic tests](https://medium.com/@hayk.gharagyozyan95/automating-alexa-skill-dialog-testing-a8ea96c6ba7d). it uses [bespoke cli](https://bespoken.io/features/#cli) and  
