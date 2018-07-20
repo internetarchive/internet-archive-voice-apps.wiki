@@ -16,4 +16,8 @@
 # Google Action
 
 # Alex Skill
-
+- AWS Lambda setup:
+  - Function code / Handler should be `index-alexa.handler`
+  - Environment variables / define env variable `DEBUG` to `ia:*`
+- IAM:
+  - AWS Lambda Role should have permission `AmazonDynamoDBFullAccess`
