@@ -6,11 +6,11 @@
 # just for a small patch (1.1.1 => 1.1.2)
 ./bin/bump-version
 
-# for minor update
-./bin/bump-version minor (1.1.1 => 1.2.0)
+# for minor update minor (1.1.1 => 1.2.0)
+./bin/bump-version minor
 
-# and major update
-./bin/bump-version major (1.1.1 => 2.0.0)
+# and major update major (1.1.1 => 2.0.0)
+./bin/bump-version major
 ```
 
 # Google Action
