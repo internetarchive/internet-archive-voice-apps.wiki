@@ -1,6 +1,8 @@
 # Update version
 
 - should have [`git-generate-changelog` installed](https://github.com/github-changelog-generator/github-changelog-generator#installation)
+- should have `origin` equal to the original repository (git@github.com:internetarchive/internet-archive-google-action.git)
+- should have writing permition to the master branch
 - usually, you would like to update the version of the app before deploying it. We have [dedicated script](https://github.com/internetarchive/internet-archive-google-action/blob/master/bin/bump-version.sh) which could run as:
 
 ```shell
