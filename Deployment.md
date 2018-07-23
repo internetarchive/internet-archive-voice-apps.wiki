@@ -14,6 +14,8 @@
 ./bin/bump-version major
 ```
 
+☝️should be run from the root directory of the repository
+
 # Google Action
 
 # Alex Skill
