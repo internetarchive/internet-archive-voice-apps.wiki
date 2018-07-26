@@ -21,6 +21,10 @@
 
 # Google Action
 
+```shell
+npm run deploy
+```
+
 # Alex Skill
 - AWS Lambda setup:
   - Function code / Handler should be `index-alexa.handler`
