@@ -10,6 +10,10 @@
 
 # Running locally
 - TODO: [read](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs/issues/73) could use [ngrok](http://ngrok.io/) + Express.js
+- Based on BST simulation
+```bash
+AWS_REGION=us-east-1 DEBUG=ia:* npm run start:alexa
+```
 
 # Setup env
 
