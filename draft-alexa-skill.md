@@ -16,6 +16,10 @@ AWS_REGION=us-east-1 DEBUG=ia:* npm run start:alexa
 ```
 
 # Setup env
+- ask init
+- choose `Yes. Set up the AWS credentials.` option
+- set your `AWS Access Key ID` and `AWS Secret Access Key`
+- Choose the vendor ID for the skills you want to manage
 
 # Deploy draft
 - [setup AWS credentials](https://developer.amazon.com/docs/smapi/set-up-credentials-for-an-amazon-web-services-account.html)
