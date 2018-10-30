@@ -8,3 +8,6 @@ Welcome to the Internet Archive Google Action wiki!
 
 # Alexa
 - [Draft Alexa Skill](draft-alexa-skill) if you would like to test locally your feature
+
+# TODO
+- [dialogs which we may support](proposition-dialogs)
