@@ -9,5 +9,8 @@ Welcome to the Internet Archive Google Action wiki!
 # Alexa
 - [Draft Alexa Skill](draft-alexa-skill) if you would like to test locally your feature
 
+# Other
+- [Metrics](metrics)
+
 # TODO
 - [dialogs which we may support](proposition-dialogs)
